@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_mostrar"
+            android:icon="@android:drawable/ic_menu_info_details"
+            android:title="@string/menu_mostrar" />
+        <item
+            android:id="@+id/nav_guardar"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="@string/menu_guardar" />
+        <item
+            android:id="@+id/nav_salir"
+            android:icon="@android:drawable/ic_lock_power_off"
+            android:title="@string/menu_salir" />
+    </group>
+</menu>
